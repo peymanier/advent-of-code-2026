@@ -7,7 +7,7 @@ def count_numbers(numbers: list[int]) -> dict[int, int]:
         if number in counts:
             counts[number] += 1
         else:
-            counts[number] = 0
+            counts[number] = 1
 
     return counts
 
